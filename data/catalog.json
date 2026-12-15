@@ -86,6 +86,14 @@
     {
      "id": "5-door",
      "name": "5 Door"
+    },
+    {
+     "id": "full-wall",
+     "name": "Full-Wall"
+    },
+    {
+     "id": "beds",
+     "name": "Beds"
     }
    ]
   },
@@ -125,7 +133,7 @@
    "id": "made-to-order",
    "name": "Made to Order",
    "title": "LED Mirrors, Sideboards & Shoe Cabinets",
-   "intro": "Model photos of designs we can make to order in our workshop. These are reference pictures, not photos of our showroom stock. Size, colour and finish are made to your choice.",
+   "intro": "Designs we can make to order in our workshop. Most are model photos, not photos of our showroom stock; pieces marked Our work are ones we made. Size, colour and finish are made to your choice.",
    "subgroups": [
     {
      "id": "led-mirrors",
@@ -138,6 +146,10 @@
     {
      "id": "shoe-cabinets",
      "name": "Shoe Cabinets"
+    },
+    {
+     "id": "dressing-units",
+     "name": "Dressing Units"
     }
    ]
   }
@@ -3616,6 +3628,765 @@
    "order": 44,
    "active": true,
    "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-BS-10",
+   "name": "Padded Headboard Bed",
+   "category": "bedroom-sets",
+   "subgroup": "beds",
+   "summary": "Bed + 2 floating side tables · our work",
+   "material": "Laminate with fabric-padded headboard",
+   "description": "A bed with a tall channel-padded headboard and two wall-mounted side tables, from a bedroom we made and fitted.",
+   "keys": [
+    "Padded headboard",
+    "Floating side tables"
+   ],
+   "tags": [
+    "Our work"
+   ],
+   "features": [
+    "A piece made and fitted by our team",
+    "We can make it again in your size and colour",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate and fabric"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-10.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 45,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BR-04",
+   "name": "Grey 4-Door Wardrobe with Mirror Unit",
+   "category": "wardrobes",
+   "subgroup": "4-door",
+   "summary": "4-door wardrobe + tall mirror unit",
+   "material": "Grey and white laminate",
+   "description": "A grey 4-door wardrobe with long black handles, next to a single-door tall unit and a full-length mirror stand.",
+   "keys": [
+    "Long bar handles",
+    "Full-length mirror"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-04.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 46,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-11",
+   "name": "Mint Gloss 3-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + dresser + side tables",
+   "material": "Mint high-gloss and white laminate",
+   "description": "Mint high-gloss wardrobe doors with long black handles, a storage bed with a padded headboard, and a matching dresser and side tables.",
+   "keys": [
+    "High-gloss doors",
+    "Storage bed"
+   ],
+   "tags": [
+    "Storage bed"
+   ],
+   "features": [
+    "We make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-11.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 47,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-12",
+   "name": "Navy & White 4-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + side table",
+   "material": "Navy and white laminate",
+   "description": "A navy 4-door wardrobe with white edges and gold handles, and a matching bed with three front drawers.",
+   "keys": [
+    "Drawer-storage bed",
+    "Gold handles"
+   ],
+   "tags": [
+    "Storage bed"
+   ],
+   "features": [
+    "We make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-12.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 48,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-13",
+   "name": "Walnut & White 4-Door Set with Corner Shelf",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + corner shelf + side table",
+   "material": "Walnut wood-grain and white laminate",
+   "description": "White 4-door wardrobe framed in walnut, with an open corner shelf unit and drawers, and a walnut bed with a white panel headboard.",
+   "keys": [
+    "Open corner shelves",
+    "Wooden handles"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-13.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 49,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-14",
+   "name": "Walnut 3-Door Set with Round Mirror Dresser",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + dresser + side tables",
+   "material": "Walnut wood-grain with white fluted accents",
+   "description": "A walnut 3-door wardrobe with white fluted handle panels, a dresser with a round mirror, and a matching bed and side tables.",
+   "keys": [
+    "Round mirror dresser",
+    "Fluted accents"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-14.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 50,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-15",
+   "name": "Golden Oak 3-Door Set with Black Inlay",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + side tables",
+   "material": "Golden oak wood-grain with black panels",
+   "description": "Golden oak 3-door wardrobe with black diamond inlay panels, and a bed with the same black and gold pattern on the headboard and footboard.",
+   "keys": [
+    "Diamond inlay design",
+    "Matching bed"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-15.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 51,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-16",
+   "name": "White & Walnut 4-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + mirror unit + dresser",
+   "material": "White and walnut wood-grain laminate",
+   "description": "A white 4-door wardrobe with walnut strips and square handles, a tall mirror unit with shelves, a dresser and a matching storage bed.",
+   "keys": [
+    "Tall mirror unit",
+    "Dresser table"
+   ],
+   "tags": [
+    "Storage bed"
+   ],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-16.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 52,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-17",
+   "name": "Sage & White 4-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + mirror unit + side tables",
+   "material": "Sage green and white laminate",
+   "description": "A white 4-door wardrobe with sage panels, a tall mirror and drawer unit, and a bed with a sage padded headboard.",
+   "keys": [
+    "Sage padded headboard",
+    "Mirror and drawer unit"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-17.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 53,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BR-05",
+   "name": "Sage 2-Door Wardrobe with Mirror",
+   "category": "wardrobes",
+   "subgroup": "2-door",
+   "summary": "2-door wardrobe with centre mirror",
+   "material": "Sage green and white laminate",
+   "description": "A sage 2-door wardrobe in a white frame, with a narrow mirror panel in the centre and a drawer below it.",
+   "keys": [
+    "Centre mirror",
+    "Inner drawer"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-05.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 54,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-18",
+   "name": "Blue & White 3-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + dresser + side table",
+   "material": "Blue and white laminate",
+   "description": "A blue 3-door wardrobe in a white frame, a mirror dresser with shelves and a stool, and a white bed with blue drawers.",
+   "keys": [
+    "Mirror dresser",
+    "Drawer-storage bed"
+   ],
+   "tags": [
+    "Storage bed"
+   ],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-18.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 55,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-19",
+   "name": "Grey & Walnut 3-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + dresser + side table",
+   "material": "Grey and walnut wood-grain laminate",
+   "description": "A grey 3-door wardrobe in a walnut frame, a lit dresser with open shelves, and a walnut bed with a grey padded headboard.",
+   "keys": [
+    "Padded headboard",
+    "Dresser with shelves"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-19.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 56,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-MO-11",
+   "name": "Wave Mirror with Floating Drawer",
+   "category": "made-to-order",
+   "subgroup": "dressing-units",
+   "summary": "Wave mirror + floating drawer + stool · our work",
+   "material": "Mirror, white laminate drawer",
+   "description": "A full-height wave-shaped mirror with a white floating drawer and a round padded stool, from a home we fitted.",
+   "keys": [
+    "Wave mirror",
+    "Floating drawer"
+   ],
+   "tags": [
+    "Our work"
+   ],
+   "features": [
+    "A piece made and fitted by our team",
+    "We can make it again in your size and colour",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-11.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 57,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-20",
+   "name": "Cream & Walnut 4-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + mirror dresser",
+   "material": "Cream gloss and walnut wood-grain laminate",
+   "description": "A cream gloss 4-door wardrobe, a tall walnut mirror dresser, and a walnut bed with white drawers underneath.",
+   "keys": [
+    "Mirror dresser",
+    "Drawer-storage bed"
+   ],
+   "tags": [
+    "Storage bed"
+   ],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-20.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 58,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-21",
+   "name": "Dark Walnut Full-Wall Wardrobe with Study Desk",
+   "category": "bedroom-sets",
+   "subgroup": "full-wall",
+   "summary": "Full-wall wardrobe + built-in desk + bed",
+   "material": "Dark walnut wood-grain laminate",
+   "description": "A dark walnut wardrobe that covers the full wall, with a built-in study desk, open shelves and lofts, next to a padded bed.",
+   "keys": [
+    "Built-in study desk",
+    "Lofts to the ceiling"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-21.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 59,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BS-22",
+   "name": "Cream Gloss 4-Door Set with Tall Headboard",
+   "category": "bedroom-sets",
+   "subgroup": "4-door",
+   "summary": "Bed + 4-door wardrobe + side tables",
+   "material": "Cream high-gloss and white laminate",
+   "description": "A cream gloss 4-door wardrobe with long gold handles, and a white bed with a wide, lit channel-padded headboard.",
+   "keys": [
+    "Wide padded headboard",
+    "Gold bar handles"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-22.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "order": 60,
+   "active": true,
+   "updatedAt": "2026-12-15T15:00:00.000Z"
   }
  ]
 }

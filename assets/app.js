@@ -29,9 +29,14 @@ const SKETCH={
   sofa:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 50V24c0-6 4-10 10-10h92c6 0 10 4 10 10v26"/><rect x="8" y="44" width="22" height="38" rx="6"/><rect x="130" y="44" width="22" height="38" rx="6"/><path d="M30 60h100v22H30z"/><path d="M80 60v22M16 82v8M144 82v8"/></svg>'
 };
 const sketchFor=p=>SKETCH[p.sketch]||(/wardrobe/.test(p.category)?SKETCH.wardrobe3:/bed/.test(p.category)?SKETCH.bed:/study|desk/.test(p.category)?SKETCH.desk2:/outdoor|chair/.test(p.category)?SKETCH.chair:SKETCH.sofa);
+/* sections whose photos are shown whole (no cropping), on a soft blurred backdrop */
+const FULL_VIEW=["made-to-order"];
+/* single tall photos in other sections that are also shown whole */
+const FULL_VIEW_CODES=["MAF-BR-04","MAF-BR-05","MAF-BS-10","MAF-BS-17","MAF-BS-21"];
 function media(p,idx=0,lazy=true){
   const src=(p.images||[])[idx];
-  if(src) return `<img src="${esc(src)}" alt="${esc(p.name)}${p.material?", "+esc(p.material):""}" ${lazy?'loading="lazy"':""} decoding="async" style="object-position:${esc(p.imagePos||"50% 55%")}">`;
+  const full=FULL_VIEW.includes(p.category)||FULL_VIEW_CODES.includes(p.code);
+  if(src) return `${full?`<img class="bg" src="${esc(src)}" alt="" aria-hidden="true" ${lazy?'loading="lazy"':""} decoding="async">`:""}<img${full?' class="full"':""} src="${esc(src)}" alt="${esc(p.name)}${p.material?", "+esc(p.material):""}" ${lazy?'loading="lazy"':""} decoding="async" style="object-position:${esc(p.imagePos||"50% 55%")}">`;
   return `<div class="sketch" style="position:absolute;inset:0">${sketchFor(p)}<span class="soon">Photos coming soon</span></div>`;
 }
 const hasPrice=p=>p.showPrice&&p.price!=null&&p.price!=="";
@@ -223,7 +228,7 @@ document.addEventListener("click",e=>{
   const bm=t.closest("[data-bagmodal]"); if(bm){ if(addToBag(bm.dataset.bagmodal,dialogOpts())) bm.textContent="Update enquiry"; return }
   const b=t.closest("[data-bag]"); if(b){ inBag(b.dataset.bag)?removeFromBag(b.dataset.bag):addToBag(b.dataset.bag); return }
   const u=t.closest("[data-unbag]"); if(u){ removeFromBag(u.dataset.unbag); return }
-  const th=t.closest("[data-thumb]"); if(th&&CUR){ const im=$("#dBody .pic > img"); if(im) im.src=CUR.images[+th.dataset.thumb]; $$("[data-thumb]").forEach(x=>x.setAttribute("aria-pressed",x===th)); return }
+  const th=t.closest("[data-thumb]"); if(th&&CUR){ $$("#dBody .pic > img").forEach(im=>im.src=CUR.images[+th.dataset.thumb]); $$("[data-thumb]").forEach(x=>x.setAttribute("aria-pressed",x===th)); return }
   if(t.closest("#bagBtn")||t.closest("#bagFab")){ openBag(); return }
   if(t.closest("#bagClear")){ BAG=[]; saveBag(); syncBag(); renderBag(); return }
   if(t.closest("#copyPhone")){ copy(S.phoneDisplay||"",t.closest("#copyPhone")); return }
