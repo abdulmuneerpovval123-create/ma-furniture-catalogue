@@ -14,7 +14,8 @@ function siteBase(){
   return location.origin+location.pathname.replace(/[^/]*$/,"");
 }
 const abs=p=>{ try{ return new URL(p,siteBase()).href }catch(e){ return p } };
-const productUrl=p=>siteBase()+"#"+p.code;
+/* each product has its own small page (p/<code>.html) whose preview image is the product photo */
+const productUrl=p=>siteBase()+"p/"+p.code.toLowerCase()+".html";
 const waLink=text=>`https://wa.me/${String(S.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(text)}`;
 const catOf=p=>CATS.find(c=>c.id===p.category)||{name:"",subgroups:[]};
 const subOf=p=>(catOf(p).subgroups||[]).find(g=>g.id===p.subgroup)||{name:""};
@@ -73,26 +74,19 @@ const ICON_BAG_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 
 /* ---------- WhatsApp message ---------- */
 function itemBlock(p,opts,i,total){
-  const L=[];
+  const L=[productUrl(p)];
   L.push(`*${total>1?(i+1)+". ":""}${p.code} · ${p.name}*`);
-  if(p.images&&p.images[0]) L.push(`Photo: ${abs(p.images[0])}`);
-  const c=catOf(p), g=subOf(p);
-  L.push(`Category: ${c.name}${g.name?" › "+g.name:""}`);
-  if(p.material) L.push(`Material: ${p.material}`);
-  if(p.summary) L.push(`Type: ${p.summary}`);
-  const o=Object.entries(opts||{}).filter(([,v])=>v);
-  if(o.length) L.push(`Selected options: ${o.map(([k,v])=>`${k} – ${v}`).join("; ")}`);
-  if(hasPrice(p)) L.push(`Listed price: ${inr(p.price)}`);
-  L.push(`Details: ${productUrl(p)}`);
+  const o=Object.entries(opts||{}).filter(([,v])=>v&&!/^as shown$/i.test(v));
+  if(o.length) L.push(o.map(([k,v])=>`${k}: ${v}`).join(" · "));
   return L.join("\n");
 }
 function enquiryText(items,customer){
   const list=items.map(it=>({p:PRODS.find(x=>x.code===it.code),opts:it.opts})).filter(x=>x.p);
-  const head=`Hello ${S.brand||"M A FURNITURE"},\n`+(list.length>1?`I'd like to enquire about these ${list.length} products from your catalogue:`:`I'd like to enquire about this product from your catalogue:`);
   const blocks=list.map((x,i)=>itemBlock(x.p,x.opts,i,list.length));
   const cust=[];
-  if(customer){ if(customer.name) cust.push(`Name: ${customer.name}`); if(customer.phone) cust.push(`Phone: ${customer.phone}`); if(customer.city) cust.push(`City / area: ${customer.city}`); if(customer.msg) cust.push(`Message: ${customer.msg}`) }
-  return [head,"",blocks.join("\n\n"),cust.length?"\n"+cust.join("\n"):"","","Please share the price, sizes and availability."].join("\n").replace(/\n{3,}/g,"\n\n");
+  if(customer){ if(customer.name) cust.push(`Name: ${customer.name}`); if(customer.phone) cust.push(`Phone: ${customer.phone}`); if(customer.city) cust.push(`Place: ${customer.city}`); if(customer.msg) cust.push(customer.msg) }
+  const ask=`Hello ${S.brand||"M A FURNITURE"}, please share the price and size of ${list.length>1?"these models":"this model"}.`;
+  return [blocks.join("\n\n"),"",ask,cust.length?"\n"+cust.join("\n"):""].join("\n").replace(/\n{3,}/g,"\n\n").trim();
 }
 
 /* ---------- rendering ---------- */

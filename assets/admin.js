@@ -373,10 +373,44 @@ async function saveProduct(){
     if(Object.keys(priv).length) PRIV[p.code]=priv; else delete PRIV[p.code];
     if(JSON.stringify(PRIV[p.code]||{})!==before){ busy("Saving private details…"); await commitPrivate(`Private details ${p.code}`) }
     for(const path of REMOVED){ if(!CAT.products.some(x=>(x.images||[]).includes(path))){ try{ busy("Removing old photos…"); await deleteFile(path,`Remove photo from ${p.code}`) }catch(e){} } }
+    try{ busy("Updating the WhatsApp photo page…"); await writeSharePage(pub) }catch(e){ console.warn("share page",e) }
     busy(); DIRTY=false; PENDING=[]; REMOVED=[];
     toast(`Saved. ${p.name} will be live in about a minute.`,4000);
     EDIT=null; render();
   }catch(e){ busy(); fail(friendly(e)) }
+}
+/* Small page per product (p/<code>.html): WhatsApp shows its og:image as a photo card.
+   Keep in step with work/scripts/sharepages.py. */
+function sharePage(p){
+  const base=siteBase(), img=base+((p.images||[])[0]||((CAT.settings.heroImages||[])[0])||"images/forestu.jpg");
+  const url=base+"p/"+p.code.toLowerCase()+".html", title=p.code+" · "+p.name;
+  const desc=[p.summary,p.material].filter(Boolean).join(" · "), d2=(desc?desc+" · ":"")+"M A Furniture, Povval, Cherkala";
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(p.name)} · M A Furniture</title>
+<meta property="og:site_name" content="M A Furniture">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(d2)}">
+<meta property="og:image" content="${esc(img)}">
+<meta property="og:image:alt" content="${esc(p.name)}">
+<meta property="og:url" content="${esc(url)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<script>location.replace("../#"+${JSON.stringify(p.code).replace(/</g,"\\u003c")});</script>
+<style>body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#F1EEE8;color:#211C17;text-align:center;padding:24px}img{max-width:min(100%,560px);border-radius:10px}a{color:#7A5719;font-weight:600}</style>
+</head><body>
+<img src="${esc(img)}" alt="${esc(p.name)}">
+<h1 style="font-size:22px;font-weight:500">${esc(title)}</h1>
+<p><a href="../#${esc(p.code)}">Open in the M A Furniture catalogue</a></p>
+</body></html>
+`;
+}
+async function writeSharePage(p){
+  const path="p/"+p.code.toLowerCase()+".html", text=sharePage(p);
+  const f=await readFile(path); if(f&&f.text===text) return;
+  await writeFile(path,strToB64(text),`Share page ${p.code}`,f&&f.sha);
 }
 async function deleteProduct(){
   const p=EDIT;
@@ -384,6 +418,7 @@ async function deleteProduct(){
     busy("Deleting…");
     await commitCatalog(c=>{ c.products=c.products.filter(x=>x.code!==p.code) },`Delete ${p.code} ${p.name}`);
     if(PRIV[p.code]){ delete PRIV[p.code]; await commitPrivate(`Remove private details ${p.code}`) }
+    try{ await deleteFile("p/"+p.code.toLowerCase()+".html",`Remove share page ${p.code}`) }catch(e){}
     for(const path of (p.images||[])){ if(!CAT.products.some(x=>(x.images||[]).includes(path))){ try{ await deleteFile(path,`Remove photo of ${p.code}`) }catch(e){} } }
     busy(); DIRTY=false; toast(`${p.name||p.code} deleted.`); EDIT=null; render();
   }catch(e){ busy(); toast(friendly(e),5000) }
