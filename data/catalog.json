@@ -11,14 +11,17 @@
   "whatsapp": "916235290961",
   "phoneDisplay": "+91 62352 90961",
   "address": "M A Furniture, Povval, Cherkala, Mulleria Road",
-  "hours": "Mon – Sat · 9:30 AM – 8:00 PM",
+  "hours": "Every day · 9:00 AM – 9:30 PM",
   "maxEnquiry": 4,
   "siteUrl": "",
   "heroImages": [
    "images/forestu.jpg",
    "images/bs_premium.jpg",
    "images/rust.jpg"
-  ]
+  ],
+  "email": "hello@mafurniture.in",
+  "instagram": "https://www.instagram.com/ma_.furniture/",
+  "mapsUrl": ""
  },
  "categories": [
   {
@@ -1617,7 +1620,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -1709,7 +1712,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -1800,7 +1803,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -1886,7 +1889,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -1980,7 +1983,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2078,7 +2081,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2172,7 +2175,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2262,7 +2265,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2356,7 +2359,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2446,7 +2449,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -2544,7 +2547,7 @@
     ],
     [
      "Warranty",
-     "1 year on manufacturing defects (sample)"
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
    ],
    "options": [
@@ -3649,7 +3652,12 @@
     "We can make it again in your size and colour",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3696,7 +3704,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3745,7 +3758,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3794,7 +3812,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3841,7 +3864,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3888,7 +3916,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3935,7 +3968,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -3984,7 +4022,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4031,7 +4074,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4078,7 +4126,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4127,7 +4180,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4174,7 +4232,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4265,7 +4328,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4312,7 +4380,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4359,7 +4432,12 @@
     "Laminate colour, handles and size can be changed to suit your room",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
    "options": [
     {
      "name": "Finish",

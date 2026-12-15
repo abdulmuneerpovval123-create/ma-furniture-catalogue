@@ -40,6 +40,8 @@ function media(p,idx=0,lazy=true){
   return `<div class="sketch" style="position:absolute;inset:0">${sketchFor(p)}<span class="soon">Photos coming soon</span></div>`;
 }
 const hasPrice=p=>p.showPrice&&p.price!=null&&p.price!=="";
+/* spec rows still marked "(sample)" are placeholders waiting for real figures: customers do not see them */
+const realSpecs=p=>(p.specs||[]).filter(r=>r&&r[0]&&r[1]&&!/\(sample\)/i.test(r[0]+" "+r[1]));
 
 /* ---------- enquiry bag (kept on this device only) ---------- */
 let BAG=[];
@@ -77,9 +79,7 @@ function itemBlock(p,opts,i,total){
   const c=catOf(p), g=subOf(p);
   L.push(`Category: ${c.name}${g.name?" › "+g.name:""}`);
   if(p.material) L.push(`Material: ${p.material}`);
-  if(p.summary) L.push(`Size / seating: ${p.summary}`);
-  const specs=(p.specs||[]).filter(r=>r&&r[0]&&r[1]&&!/^(Upholstery|Seating|Finish)$/i.test(r[0])).slice(0,10);
-  if(specs.length){ L.push("Specifications:"); specs.forEach(([k,v])=>L.push(`  • ${k}: ${v}`)) }
+  if(p.summary) L.push(`Type: ${p.summary}`);
   const o=Object.entries(opts||{}).filter(([,v])=>v);
   if(o.length) L.push(`Selected options: ${o.map(([k,v])=>`${k} – ${v}`).join("; ")}`);
   if(hasPrice(p)) L.push(`Listed price: ${inr(p.price)}`);
@@ -137,6 +137,7 @@ function renderCatalogue(){
   const live=CATS.filter(c=>catProducts(c).length);
   $("#rail").innerHTML=live.map(c=>`<a class="chip" href="#${esc(c.id)}">${esc(c.name)} <small>${catProducts(c).length}</small></a>`).join("")+`<a class="chip" href="#contact">Contact</a>`;
   $("#nav").innerHTML=live.map(c=>`<a href="#${esc(c.id)}">${esc(c.name)}</a>`).join("")+`<a href="#contact">Contact</a>`;
+  const fc=$("#footCats"); if(fc) fc.innerHTML=live.map(c=>`<li><a href="#${esc(c.id)}">${esc(c.name)}</a></li>`).join("");
   $("#factCount").textContent=PRODS.filter(p=>(p.images||[]).length).length;
   if(live[0]) $("#browseBtn").href="#"+live[0].id;
   syncBag(); spy();
@@ -146,9 +147,15 @@ function renderShell(){
   set("brandName",S.brand); set("brandSub",S.subtitle); set("tagline",S.tagline); set("heroTitle",S.heroTitle); set("heroAccent",S.heroAccent); set("heroText",S.heroText);
   set("subLine",(S.subtitle||"").replace(/,\s*/g," · ").replace(/\s*&\s*/g," · ")); set("phoneTxt",S.phoneDisplay); set("addrTxt",S.address); set("hoursTxt",S.hours);
   set("footBrand",S.brand); set("footSub",S.subtitle); set("yr",new Date().getFullYear());
+  set("footAddr",S.address); set("footHours",S.hours); set("footPhone",S.phoneDisplay); set("heroAddr",S.address); set("heroHours",S.hours);
+  ["#mailTxt","#footMail"].forEach(id=>{ const a=$(id); if(!a) return; if(S.email){ a.textContent=S.email; a.href="mailto:"+S.email } else a.closest("p,.line").hidden=true });
+  const ig=S.instagram||"", igName=ig?"@"+ig.replace(/\/+$/,"").split("/").pop():"";
+  ["#igTxt","#footIg"].forEach(id=>{ const a=$(id); if(!a) return; if(ig){ a.textContent=(id==="#footIg"?"Instagram ":"")+igName; a.href=ig } else a.closest("p,.line").hidden=true });
+  const mp=$("#mapLink"), fm=$("#footMap"); if(S.mapsUrl){ mp.href=fm.href=S.mapsUrl; mp.hidden=false } else { mp.hidden=true; fm.closest("p").hidden=true }
+  const tel="tel:+"+String(S.whatsapp||"").replace(/\D/g,""); $$(".telLink").forEach(a=>a.href=tel);
   document.title=(S.brand?S.brand.replace(/\b(\w)(\w*)/g,(m,a,b)=>a+b.toLowerCase()):"Furniture")+" Catalogue";
   const general=waLink(`Hello ${S.brand||""}, I saw your catalogue and would like to know more.`);
-  ["#topWa","#fab"].forEach(s=>$(s).href=general); $$(".heroWa").forEach(a=>a.href=general);
+  ["#topWa","#fab"].forEach(s=>$(s).href=general); $$(".heroWa,.footWa").forEach(a=>a.href=general);
   const heroImgs=(S.heroImages&&S.heroImages.length?S.heroImages:PRODS.filter(p=>(p.images||[]).length).slice(0,3).map(p=>p.images[0])).slice(0,3);
   const first=PRODS.find(p=>(p.images||[])[0]===heroImgs[0]);
   $("#heroArt").innerHTML=heroImgs.map((src,i)=>`<figure><img src="${esc(src)}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async" style="object-position:50% 58%">${i===0&&first?`<figcaption class="plate"><b>${esc(first.name)}</b><code>${esc(first.code)}</code></figcaption>`:""}</figure>`).join("");
@@ -179,7 +186,7 @@ function openP(code,presetOpts){
      <p>${esc(p.description||"")}</p>
      ${(p.features||[]).length?`<ul class="feat">${p.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:""}
      ${(p.options||[]).filter(o=>o.values&&o.values.length).length?`<div class="opts" id="opts"><h4>Choose your options</h4>${p.options.filter(o=>o.values&&o.values.length).map((o,i)=>`<label for="opt-${i}">${esc(o.name)}<select id="opt-${i}" data-optname="${esc(o.name)}">${o.values.map(v=>`<option${sel[o.name]===v?" selected":""}>${esc(v)}</option>`).join("")}</select></label>`).join("")}</div>`:""}
-     ${(p.specs||[]).length?`<div class="specs"><table><caption>Specifications</caption><tbody>${p.specs.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div>`:""}
+     ${realSpecs(p).length?`<div class="specs"><table><caption>Specifications</caption><tbody>${realSpecs(p).map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div>`:""}
      ${notes.map(n=>`<p class="sample">${esc(n)}</p>`).join("")}<p class="sample">Specifications are for reference. Exact materials, sizes and finishes are confirmed at the time of order.</p>
      <div class="actions" style="flex-wrap:wrap">
        <a class="btn btn-wa" id="dWa" target="_blank" rel="noopener">Enquire on WhatsApp</a>
