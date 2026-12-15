@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-10-25T16:40:44.861Z",
+ "updated": "2026-12-15T11:30:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -118,6 +118,26 @@
     {
      "id": "sit-out-chairs",
      "name": "Sit-out Chairs"
+    }
+   ]
+  },
+  {
+   "id": "made-to-order",
+   "name": "Made to Order",
+   "title": "LED Mirrors, Sideboards & Shoe Cabinets",
+   "intro": "Model photos of designs we can make to order in our workshop. These are reference pictures, not photos of our showroom stock. Size, colour and finish are made to your choice.",
+   "subgroups": [
+    {
+     "id": "led-mirrors",
+     "name": "LED Mirrors"
+    },
+    {
+     "id": "sideboards",
+     "name": "Sideboards"
+    },
+    {
+     "id": "shoe-cabinets",
+     "name": "Shoe Cabinets"
     }
    ]
   }
@@ -3093,6 +3113,509 @@
    "order": 34,
    "active": true,
    "updatedAt": "2026-10-25T16:40:44.205Z"
+  },
+  {
+   "code": "MAF-MO-01",
+   "name": "Wave LED Mirror",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · warm LED backlight",
+   "material": "Mirror with LED backlight",
+   "description": "A full-length mirror with a soft wave-shaped edge and a warm LED glow behind it. Makes a living room or hallway feel bigger and brighter.",
+   "keys": [
+    "Wave shape",
+    "Warm glow"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-01.jpg"
+   ],
+   "imagePos": "50% 40%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 35,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-02",
+   "name": "Curved Organic LED Mirror",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · warm LED backlight",
+   "material": "Mirror with LED backlight",
+   "description": "A tall mirror with a flowing, curved outline and warm backlight. A calm feature piece for an entrance or dressing area.",
+   "keys": [
+    "Organic shape",
+    "Warm glow"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-02.jpg"
+   ],
+   "imagePos": "50% 40%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 36,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-03",
+   "name": "Capsule Ring-Light Mirror",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · warm LED ring",
+   "material": "Mirror with LED ring light",
+   "description": "A capsule-shaped standing mirror with a glowing LED ring inside a light frame. Good for a bedroom or dressing corner.",
+   "keys": [
+    "Capsule shape",
+    "LED ring"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-03.jpg"
+   ],
+   "imagePos": "50% 45%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 37,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-04",
+   "name": "Capsule LED Mirror, Cool White",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · cool white backlight",
+   "material": "Mirror with LED backlight",
+   "description": "A frameless capsule mirror with a bright cool-white backlight. A clean, modern look for a bedroom or passage.",
+   "keys": [
+    "Capsule shape",
+    "Cool white"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-04.jpg"
+   ],
+   "imagePos": "40% 40%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 38,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-05",
+   "name": "Tall Oval LED Mirror",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · warm LED backlight",
+   "material": "Mirror with LED backlight",
+   "description": "A tall frameless oval mirror with a warm halo of light. Simple and elegant for any room.",
+   "keys": [
+    "Oval",
+    "Warm glow"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-05.jpg"
+   ],
+   "imagePos": "50% 45%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 39,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-06",
+   "name": "Rounded Rectangle LED Mirror",
+   "category": "made-to-order",
+   "subgroup": "led-mirrors",
+   "summary": "Full-length · warm LED backlight",
+   "material": "Mirror with LED backlight",
+   "description": "A full-length mirror with rounded corners and warm LED backlight. Fits neatly beside a wardrobe or in a living room.",
+   "keys": [
+    "Rounded corners",
+    "Warm glow"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "LED light",
+     "values": [
+      "Warm white",
+      "Cool white",
+      "Natural white"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "Full length",
+      "Medium",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-06.jpg"
+   ],
+   "imagePos": "40% 45%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 40,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-07",
+   "name": "Oak & Grey 3-Drawer Sideboard",
+   "category": "made-to-order",
+   "subgroup": "sideboards",
+   "summary": "2 doors + 3 drawers",
+   "material": "Light oak frame with grey shutters",
+   "description": "A sideboard with a light oak frame, two grey doors and three drawers. Plenty of storage for a dining or living room.",
+   "keys": [
+    "2 doors",
+    "3 drawers"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As in the photo",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As in the photo",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-07.jpg"
+   ],
+   "imagePos": "50% 60%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 41,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-08",
+   "name": "Taupe Sideboard on Black Legs",
+   "category": "made-to-order",
+   "subgroup": "sideboards",
+   "summary": "2 doors + 3 drawers",
+   "material": "Taupe finish with black metal legs",
+   "description": "A taupe sideboard with two doors, three drawers and slim black legs. A soft, modern colour for living and dining rooms.",
+   "keys": [
+    "2 doors",
+    "3 drawers",
+    "Metal legs"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As in the photo",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As in the photo",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-08.jpg"
+   ],
+   "imagePos": "50% 60%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 42,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-09",
+   "name": "Walnut & Black Sideboard",
+   "category": "made-to-order",
+   "subgroup": "sideboards",
+   "summary": "6 doors + 3 drawers",
+   "material": "Walnut frame with black shutters on metal legs",
+   "description": "A long sideboard with a walnut frame, black doors and drawers, standing on metal legs. Ideal for a hall, foyer or TV wall.",
+   "keys": [
+    "Long unit",
+    "Metal legs"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As in the photo",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As in the photo",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-09.jpg"
+   ],
+   "imagePos": "50% 55%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 43,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+   "code": "MAF-MO-10",
+   "name": "Oak & White Shoe Cabinet",
+   "category": "made-to-order",
+   "subgroup": "shoe-cabinets",
+   "summary": "2 doors + open side shelves",
+   "material": "Light wood with white shutters",
+   "description": "A shoe cabinet with two white doors, open side shelves for daily shoes and a display top. Keeps the entrance neat.",
+   "keys": [
+    "Open shelves",
+    "Display top"
+   ],
+   "tags": [
+    "Model photo"
+   ],
+   "features": [
+    "Model photo: we make this design to order in your size and colour",
+    "Size, colour and finish can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As in the photo",
+      "Your choice of laminate"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As in the photo",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-10.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "order": 44,
+   "active": true,
+   "updatedAt": "2026-12-15T11:30:00.000Z"
   }
  ]
 }
