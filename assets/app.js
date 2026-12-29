@@ -33,7 +33,7 @@ const sketchFor=p=>SKETCH[p.sketch]||(/wardrobe/.test(p.category)?SKETCH.wardrob
 /* sections whose photos are shown whole (no cropping), on a soft blurred backdrop */
 const FULL_VIEW=["made-to-order"];
 /* single tall photos in other sections that are also shown whole */
-const FULL_VIEW_CODES=["MAF-BR-04","MAF-BR-05","MAF-BS-10","MAF-BS-17","MAF-BS-21"];
+const FULL_VIEW_CODES=["MAF-BR-04","MAF-BR-05","MAF-BS-10","MAF-BS-17","MAF-BS-21","MAF-BR-06","MAF-BR-07","MAF-BS-23","MAF-DN-01","MAF-BR-08","MAF-BR-09","MAF-SR-01"];
 function media(p,idx=0,lazy=true){
   const src=(p.images||[])[idx];
   const full=FULL_VIEW.includes(p.category)||FULL_VIEW_CODES.includes(p.code);

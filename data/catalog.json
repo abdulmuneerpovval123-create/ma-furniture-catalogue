@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T11:30:00.000Z",
+ "updated": "2026-12-29T14:05:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -129,6 +129,30 @@
     {
      "id": "sit-out-chairs",
      "name": "Sit-out Chairs"
+    }
+   ]
+  },
+  {
+   "id": "dining",
+   "name": "Dining",
+   "title": "Kitchen & Dining Tables",
+   "intro": "Kitchen and dining tables with chairs. Size and finish can be made to your choice.",
+   "subgroups": [
+    {
+     "id": "dining-sets",
+     "name": "Table & Chairs"
+    }
+   ]
+  },
+  {
+   "id": "shoe-rack",
+   "name": "Shoe Rack",
+   "title": "Shoe Racks",
+   "intro": "Shoe racks made in our workshop. Size and finish can be made to your choice.",
+   "subgroups": [
+    {
+     "id": "shoe-racks",
+     "name": "Shoe Racks"
     }
    ]
   },
@@ -4465,6 +4489,382 @@
    "order": 60,
    "active": true,
    "updatedAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+   "code": "MAF-BR-06",
+   "name": "4 Ft 2-Door Plain Wardrobe",
+   "category": "wardrobes",
+   "subgroup": "2-door",
+   "summary": "4 feet · 2 doors · plain",
+   "material": "White body with gloss laminate doors",
+   "description": "A 4-foot 2-door wardrobe with plain gloss doors in a white frame, long black bar handles and key locks. Shown in cream, peach and grey doors.",
+   "keys": [
+    "4 feet wide",
+    "Plain doors",
+    "Key locks"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As shown",
+      "Cream",
+      "Peach",
+      "Grey",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-06.jpg",
+    "images/maf-br-06-2.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 61
+  },
+  {
+   "code": "MAF-BR-07",
+   "name": "3-Door Wardrobe with Mirror",
+   "category": "wardrobes",
+   "subgroup": "3-door",
+   "summary": "3 doors · centre mirror",
+   "material": "Matt laminate with wood-look top",
+   "description": "A 3-door wardrobe with a mirror on the centre door, a wood-look top and plinth, long black bar handles and key locks. Shown in taupe and grey.",
+   "keys": [
+    "Centre mirror",
+    "Wood-look top",
+    "Key locks"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As shown",
+      "Taupe",
+      "Grey",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-07.jpg",
+    "images/maf-br-07-2.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 62
+  },
+  {
+   "code": "MAF-BS-23",
+   "name": "White & Brown 3-Door Bedroom Set",
+   "category": "bedroom-sets",
+   "subgroup": "3-door",
+   "summary": "Bed + 3-door wardrobe + dressing unit + side table",
+   "material": "White and brown laminate",
+   "description": "A brown 3-door wardrobe with a white dressing unit and mirror beside it, a white bed with brown headboard panels, and a matching side table.",
+   "keys": [
+    "3-door wardrobe",
+    "Dressing unit with mirror",
+    "Side table"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Bed size",
+     "values": [
+      "King",
+      "Queen"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-bs-23.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 63
+  },
+  {
+   "code": "MAF-DN-01",
+   "name": "Kitchen Table with 4 Chairs",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 4 chairs",
+   "material": "Wooden frame with marble-look top",
+   "description": "A square wooden kitchen table with a marble-look top and four slatted wooden chairs that tuck in under it.",
+   "keys": [
+    "4 chairs",
+    "Marble-look top",
+    "Chairs tuck in"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and finish",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-01.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 64
+  },
+  {
+   "code": "MAF-BR-08",
+   "name": "2-Door Wardrobe, Plain or with Mirror",
+   "category": "wardrobes",
+   "subgroup": "2-door",
+   "summary": "2 doors · plain or with mirror",
+   "material": "Laminate doors in a white frame",
+   "description": "A 2-door wardrobe in a white frame with long black bar handles and key locks. Shown in plain white, and in grey with a mirror on one door.",
+   "keys": [
+    "Plain or mirror door",
+    "Key locks"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
+   "options": [
+    {
+     "name": "Model",
+     "values": [
+      "Plain",
+      "With mirror"
+     ]
+    },
+    {
+     "name": "Colour",
+     "values": [
+      "As shown",
+      "White",
+      "Grey",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-08.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 65
+  },
+  {
+   "code": "MAF-BR-09",
+   "name": "Mint 3-Door Wardrobe with Mirror",
+   "category": "wardrobes",
+   "subgroup": "3-door",
+   "summary": "3 doors · centre mirror",
+   "material": "Mint doors with oak-look body",
+   "description": "A mint green 3-door wardrobe in an oak-look body, with a mirror on the centre door, long black bar handles and key locks.",
+   "keys": [
+    "Centre mirror",
+    "Oak-look body",
+    "Key locks"
+   ],
+   "tags": [],
+   "features": [
+    "Design render: we make this design to order in your size and colour",
+    "Laminate colour, handles and size can be changed to suit your room",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Warranty",
+     "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
+    ]
+   ],
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-br-09.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 66
+  },
+  {
+   "code": "MAF-SR-01",
+   "name": "3-Shelf Wooden Shoe Rack",
+   "category": "shoe-rack",
+   "subgroup": "shoe-racks",
+   "summary": "3 slatted shelves · open",
+   "material": "Wood-grain finish",
+   "description": "An open shoe rack with three slatted shelves in a warm wood-grain finish. Made in our workshop.",
+   "keys": [
+    "3 shelves",
+    "Slatted for air flow"
+   ],
+   "tags": [
+    "Our work"
+   ],
+   "features": [
+    "Made in our workshop",
+    "Size and finish can be changed on order",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-sr-01.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": true,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "order": 67
   }
  ]
 }
