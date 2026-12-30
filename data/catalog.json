@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T15:05:00.000Z",
+ "updated": "2026-12-30T15:40:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -21,7 +21,11 @@
   ],
   "email": "hello@mafurniture.in",
   "instagram": "https://www.instagram.com/ma_.furniture/",
-  "mapsUrl": "https://maps.app.goo.gl/MWP5LiXRUQySowzu7"
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=M+A+funiture+povval&query_place_id=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
+  "placeId": "ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=M+A+funiture+povval&destination_place_id=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
+  "reviewUrl": "https://search.google.com/local/writereview?placeid=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
+  "mapEmbed": "https://maps.google.com/maps?q=12.5166038,75.085354&hl=en&z=16&output=embed"
  },
  "categories": [
   {

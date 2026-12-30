@@ -71,6 +71,28 @@
     </div>
   </section>
 
+  <section class="showroom" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="map-card"><iframe id="mapFrame" title="Map to the M A Furniture showroom" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <div class="visit-info">
+        <div class="eyebrow">Visit our showroom</div>
+        <h2 id="visitTitle">See the furniture in person.</h2>
+        <p class="lede">Come and feel the fabrics, check the finish and talk to the people who make it.</p>
+        <div class="lines">
+          <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Address</small><strong id="visitAddr"></strong></div></div>
+          <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Open</small><strong id="visitHours"></strong></div></div>
+        </div>
+        <div class="ctas"><a class="btn btn-dark" id="dirBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Get directions</a><a class="btn" id="mapsBtn" target="_blank" rel="noopener">Open in Google Maps</a></div>
+        <div class="review-card" id="reviewCard">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <h3>Bought from us? Tell others how it went.</h3>
+          <p>Your review on Google helps other families choose with confidence, and it helps us improve.</p>
+          <div class="ctas"><a class="btn btn-brass" id="reviewBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l4-1L19 8l-3-3L5 16l-1 4zM14 7l3 3"/></svg>Write a review on Google</a><a class="btn" id="readReviews" target="_blank" rel="noopener">Read our reviews</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contact">
     <div class="wrap">
       <div>
@@ -107,7 +129,7 @@
       <span id="footSub"></span>
       <a class="btn btn-wa footWa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Chat on WhatsApp</a>
     </div>
-    <div><h4>Visit</h4><p id="footAddr"></p><p id="footHours"></p><p><a id="footMap" target="_blank" rel="noopener">Get directions</a></p></div>
+    <div><h4>Visit</h4><p id="footAddr"></p><p id="footHours"></p><p><a id="footMap" target="_blank" rel="noopener">Get directions</a></p><p><a id="footReview" target="_blank" rel="noopener">Write a review</a></p></div>
     <div><h4>Contact</h4><p><a class="telLink" id="footPhone"></a></p><p><a id="footMail"></a></p><p><a id="footIg" target="_blank" rel="noopener"></a></p><p><a href="#contact">Send an enquiry</a></p></div>
     <div><h4>Collection</h4><ul id="footCats"></ul></div>
   </div>

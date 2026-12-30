@@ -130,7 +130,7 @@ function renderCatalogue(){
   $("#catalogue").innerHTML=out||`<div class="wrap loading">New designs are being added. Please check back soon.</div>`;
   const live=CATS.filter(c=>catProducts(c).length);
   $("#rail").innerHTML=live.map(c=>`<a class="chip" href="#${esc(c.id)}">${esc(c.name)} <small>${catProducts(c).length}</small></a>`).join("")+`<a class="chip" href="#contact">Contact</a>`;
-  $("#nav").innerHTML=live.map(c=>`<a href="#${esc(c.id)}">${esc(c.name)}</a>`).join("")+`<a href="#contact">Contact</a>`;
+  $("#nav").innerHTML=live.map(c=>`<a href="#${esc(c.id)}">${esc(c.name)}</a>`).join("")+`<a href="#visit">Visit &amp; reviews</a><a href="#contact">Contact</a>`;
   const fc=$("#footCats"); if(fc) fc.innerHTML=live.map(c=>`<li><a href="#${esc(c.id)}">${esc(c.name)}</a></li>`).join("");
   $("#factCount").textContent=PRODS.filter(p=>(p.images||[]).length).length;
   if(live[0]) $("#browseBtn").href="#"+live[0].id;
@@ -145,7 +145,17 @@ function renderShell(){
   ["#mailTxt","#footMail"].forEach(id=>{ const a=$(id); if(!a) return; if(S.email){ a.textContent=S.email; a.href="mailto:"+S.email } else a.closest("p,.line").hidden=true });
   const ig=S.instagram||"", igName=ig?"@"+ig.replace(/\/+$/,"").split("/").pop():"";
   ["#igTxt","#footIg"].forEach(id=>{ const a=$(id); if(!a) return; if(ig){ a.textContent=(id==="#footIg"?"Instagram ":"")+igName; a.href=ig } else a.closest("p,.line").hidden=true });
-  const mp=$("#mapLink"), fm=$("#footMap"); if(S.mapsUrl){ mp.href=fm.href=S.mapsUrl; mp.hidden=false } else { mp.hidden=true; fm.closest("p").hidden=true }
+  const dir=S.directionsUrl||S.mapsUrl;
+  const mp=$("#mapLink"), fm=$("#footMap"); if(dir){ mp.href=fm.href=dir; mp.hidden=false } else { mp.hidden=true; fm.closest("p").hidden=true }
+  set("visitAddr",S.address); set("visitHours",S.hours);
+  const vs=$("#visit"); if(vs){
+    const mf=$("#mapFrame"); if(S.mapEmbed) mf.src=S.mapEmbed; else mf.closest(".map-card").hidden=true;
+    if(dir) $("#dirBtn").href=dir; else $("#dirBtn").hidden=true;
+    if(S.mapsUrl) $("#mapsBtn").href=S.mapsUrl; else $("#mapsBtn").hidden=true;
+    if(S.reviewUrl){ $("#reviewBtn").href=$("#footReview").href=S.reviewUrl } else { $("#reviewCard").hidden=true; $("#footReview").closest("p").hidden=true }
+    if(S.mapsUrl) $("#readReviews").href=S.mapsUrl; else $("#readReviews").hidden=true;
+    if(!S.mapEmbed&&!dir&&!S.reviewUrl) vs.hidden=true;
+  }
   const tel="tel:+"+String(S.whatsapp||"").replace(/\D/g,""); $$(".telLink").forEach(a=>a.href=tel);
   document.title=(S.brand?S.brand.replace(/\b(\w)(\w*)/g,(m,a,b)=>a+b.toLowerCase()):"Furniture")+" Catalogue";
   const general=waLink(`Hello ${S.brand||""}, I saw your catalogue and would like to know more.`);
