@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T15:40:00.000Z",
+ "updated": "2026-12-30T15:50:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -21,11 +21,11 @@
   ],
   "email": "hello@mafurniture.in",
   "instagram": "https://www.instagram.com/ma_.furniture/",
-  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=M+A+funiture+povval&query_place_id=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
-  "placeId": "ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
-  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=M+A+funiture+povval&destination_place_id=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
-  "reviewUrl": "https://search.google.com/local/writereview?placeid=ChIJ9ZFlqCCFpDsR2A7JUogRHiI",
-  "mapEmbed": "https://maps.google.com/maps?q=12.5166038,75.085354&hl=en&z=16&output=embed"
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MA+Furniture+Povval&query_place_id=ChIJG50wOwCFpDsRdr2ExOX2C6o",
+  "placeId": "ChIJG50wOwCFpDsRdr2ExOX2C6o",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=MA+Furniture+Povval&destination_place_id=ChIJG50wOwCFpDsRdr2ExOX2C6o",
+  "reviewUrl": "https://search.google.com/local/writereview?placeid=ChIJG50wOwCFpDsRdr2ExOX2C6o",
+  "mapEmbed": "https://maps.google.com/maps?q=12.5098194,75.0783825&hl=en&z=16&output=embed"
  },
  "categories": [
   {
