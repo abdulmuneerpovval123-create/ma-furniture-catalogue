@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T14:05:00.000Z",
+ "updated": "2026-12-30T14:55:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -4710,7 +4710,7 @@
    "subgroup": "2-door",
    "summary": "2 doors · plain or with mirror",
    "material": "Laminate doors in a white frame",
-   "description": "A 2-door wardrobe in a white frame with long black bar handles and key locks. Shown in plain white, and in grey with a mirror on one door.",
+   "description": "A tall 2-door wardrobe in a white frame with long black bar handles and key locks. Shown in plain white and plain beige, and in grey with a mirror on one door.",
    "keys": [
     "Plain or mirror door",
     "Key locks"
@@ -4740,6 +4740,7 @@
      "values": [
       "As shown",
       "White",
+      "Beige",
       "Grey",
       "Other (tell us)"
      ]
@@ -4753,7 +4754,8 @@
     }
    ],
    "images": [
-    "images/maf-br-08.jpg"
+    "images/maf-br-08.jpg",
+    "images/maf-br-08-2.jpg"
    ],
    "imagePos": "50% 50%",
    "styled": false,
@@ -4761,7 +4763,7 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T14:55:00.000Z",
    "order": 65
   },
   {
