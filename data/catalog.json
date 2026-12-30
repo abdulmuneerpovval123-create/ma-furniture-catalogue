@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T14:55:00.000Z",
+ "updated": "2026-12-30T15:05:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -4497,9 +4497,9 @@
    "subgroup": "2-door",
    "summary": "4 feet · 2 doors · plain",
    "material": "White body with gloss laminate doors",
-   "description": "A 4-foot 2-door wardrobe with plain gloss doors in a white frame, long black bar handles and key locks. Shown in cream, peach and grey doors.",
+   "description": "A 4-foot tall 2-door wardrobe with plain gloss doors in a white frame, long black bar handles and key locks. Shown in cream, peach and grey doors.",
    "keys": [
-    "4 feet wide",
+    "4 feet tall",
     "Plain doors",
     "Key locks"
    ],
@@ -4510,6 +4510,10 @@
     "Ask on WhatsApp for a quote"
    ],
    "specs": [
+    [
+     "Size",
+     "W 31\" × D 16\" × H 48\""
+    ],
     [
      "Warranty",
      "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
@@ -4544,19 +4548,18 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 61
   },
   {
    "code": "MAF-BR-07",
-   "name": "3-Door Wardrobe with Mirror",
+   "name": "3-Door Wardrobe",
    "category": "wardrobes",
    "subgroup": "3-door",
-   "summary": "3 doors · centre mirror",
+   "summary": "3 doors",
    "material": "Matt laminate with wood-look top",
-   "description": "A 3-door wardrobe with a mirror on the centre door, a wood-look top and plinth, long black bar handles and key locks. Shown in taupe and grey.",
+   "description": "A 3-door wardrobe with a wood-look top and plinth, long black bar handles and key locks. Shown in taupe and grey.",
    "keys": [
-    "Centre mirror",
     "Wood-look top",
     "Key locks"
    ],
@@ -4567,6 +4570,10 @@
     "Ask on WhatsApp for a quote"
    ],
    "specs": [
+    [
+     "Size",
+     "W 48\" × D 16\" × H 75\""
+    ],
     [
      "Warranty",
      "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
@@ -4600,7 +4607,7 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 62
   },
   {
@@ -4609,12 +4616,12 @@
    "category": "bedroom-sets",
    "subgroup": "3-door",
    "summary": "Bed + 3-door wardrobe + dressing unit + side table",
-   "material": "White and brown laminate",
-   "description": "A brown 3-door wardrobe with a white dressing unit and mirror beside it, a white bed with brown headboard panels, and a matching side table.",
+   "material": "White body with brown finish",
+   "description": "A 3-door bedroom set in a white body with brown finish: a 3-door wardrobe with a dressing table and mirror beside it, a 75 × 60 cot with brown headboard panels, and a matching side table. The colour can be changed to any colour you choose.",
    "keys": [
+    "75 × 60 cot",
     "3-door wardrobe",
-    "Dressing unit with mirror",
-    "Side table"
+    "Dressing table with mirror"
    ],
    "tags": [],
    "features": [
@@ -4624,6 +4631,22 @@
    ],
    "specs": [
     [
+     "Cot",
+     "75 × 60"
+    ],
+    [
+     "Wardrobe",
+     "W 48\" × D 16\" × H 75\""
+    ],
+    [
+     "Dressing table",
+     "18\""
+    ],
+    [
+     "Colour",
+     "White body with brown finish as shown; any colour can be chosen"
+    ],
+    [
      "Warranty",
      "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
     ]
@@ -4632,15 +4655,15 @@
     {
      "name": "Colour",
      "values": [
-      "As shown",
-      "Other (tell us)"
+      "As shown (white body, brown finish)",
+      "Any colour (tell us)"
      ]
     },
     {
      "name": "Bed size",
      "values": [
-      "King",
-      "Queen"
+      "75 × 60 (as shown)",
+      "Other size (tell us)"
      ]
     }
    ],
@@ -4653,7 +4676,7 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 63
   },
   {
@@ -4661,20 +4684,33 @@
    "name": "Kitchen Table with 4 Chairs",
    "category": "dining",
    "subgroup": "dining-sets",
-   "summary": "Table + 4 chairs",
-   "material": "Wooden frame with marble-look top",
-   "description": "A square wooden kitchen table with a marble-look top and four slatted wooden chairs that tuck in under it.",
+   "summary": "Table + 4 chairs · 3 × 3 ft",
+   "material": "Acacia wood",
+   "description": "A square acacia wood kitchen table, 3 ft by 3 ft, with a marble-look top and four slatted wooden chairs that tuck in under it.",
    "keys": [
-    "4 chairs",
-    "Marble-look top",
-    "Chairs tuck in"
+    "Acacia wood",
+    "3 × 3 ft table",
+    "4 chairs"
    ],
    "tags": [],
    "features": [
     "Design render: we make this design to order in your size and finish",
     "Ask on WhatsApp for a quote"
    ],
-   "specs": [],
+   "specs": [
+    [
+     "Wood",
+     "Acacia"
+    ],
+    [
+     "Table top",
+     "3 ft × 3 ft"
+    ],
+    [
+     "Chairs",
+     "4"
+    ]
+   ],
    "options": [
     {
      "name": "Finish",
@@ -4700,7 +4736,7 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 64
   },
   {
@@ -4722,6 +4758,10 @@
     "Ask on WhatsApp for a quote"
    ],
    "specs": [
+    [
+     "Size",
+     "W 31\" × D 16\" × H 75\""
+    ],
     [
      "Warranty",
      "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
@@ -4763,19 +4803,18 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-30T14:55:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 65
   },
   {
    "code": "MAF-BR-09",
-   "name": "Mint 3-Door Wardrobe with Mirror",
+   "name": "3-Door Wardrobe",
    "category": "wardrobes",
    "subgroup": "3-door",
-   "summary": "3 doors · centre mirror",
+   "summary": "3 doors",
    "material": "Mint doors with oak-look body",
-   "description": "A mint green 3-door wardrobe in an oak-look body, with a mirror on the centre door, long black bar handles and key locks.",
+   "description": "A mint green 3-door wardrobe in an oak-look body, with long black bar handles and key locks.",
    "keys": [
-    "Centre mirror",
     "Oak-look body",
     "Key locks"
    ],
@@ -4786,6 +4825,10 @@
     "Ask on WhatsApp for a quote"
    ],
    "specs": [
+    [
+     "Size",
+     "W 48\" × D 16\" × H 75\""
+    ],
     [
      "Warranty",
      "5 years on the board and 6 months on fittings. Models with a 2 or 3-year warranty are also available."
@@ -4816,7 +4859,7 @@
    "price": null,
    "showPrice": false,
    "active": true,
-   "updatedAt": "2026-12-29T14:05:00.000Z",
+   "updatedAt": "2026-12-30T15:05:00.000Z",
    "order": 66
   },
   {
