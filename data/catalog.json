@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T15:50:00.000Z",
+ "updated": "2027-01-02T13:45:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -4914,6 +4914,625 @@
    "active": true,
    "updatedAt": "2026-12-29T14:05:00.000Z",
    "order": 67
+  },
+  {
+   "code": "MAF-DN-02",
+   "name": "Twin Fluted Pedestal Dining Table",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table only · twin pedestal",
+   "material": "Cream top, fluted wooden pedestals",
+   "description": "A large dining table with a cream top resting on two round fluted wooden pedestals in a deep polish.",
+   "keys": [
+    "Twin fluted pedestals",
+    "Cream top"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table only · twin pedestal"
+    ],
+    [
+     "Finish",
+     "Cream top, fluted wooden pedestals"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-02.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 68
+  },
+  {
+   "code": "MAF-DN-03",
+   "name": "Ivory Gloss 6-Seater Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "Ivory gloss top, wooden base",
+   "description": "A dining set with a glossy ivory top on a solid wooden block base, and six chairs with channel-stitched cream backs in wooden frames.",
+   "keys": [
+    "Gloss ivory top",
+    "6 channel-back chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "Ivory gloss top, wooden base"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-03.jpg",
+    "images/maf-dn-03-2.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 69
+  },
+  {
+   "code": "MAF-DN-04",
+   "name": "White Top Dining Set with Quilted Chairs",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "White top, wooden legs",
+   "description": "A white-top dining table on wooden legs, shown with quilted fabric chairs on dark wooden legs. Two of the chairs in the photo are in a brown channel-stitched style.",
+   "keys": [
+    "White top",
+    "Quilted chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "White top, wooden legs"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-04.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 70
+  },
+  {
+   "code": "MAF-DN-05",
+   "name": "Grey Marble-Look Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + chairs",
+   "material": "Grey marble-look top, wooden V base",
+   "description": "A grey marble-look top on a wooden base with angled legs joined low down, with diamond-quilted fabric chairs.",
+   "keys": [
+    "Grey marble-look top",
+    "Quilted chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + chairs"
+    ],
+    [
+     "Finish",
+     "Grey marble-look top, wooden V base"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-05.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 71
+  },
+  {
+   "code": "MAF-DN-06",
+   "name": "Curved Chair Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 curved chairs",
+   "material": "Two-tone fabric chairs, dark wood",
+   "description": "Six curved-back chairs with a soft cream seat and back and a golden-tan outer shell on dark wooden legs, around a dark-top table on a curved base.",
+   "keys": [
+    "Curved-back chairs",
+    "Two-tone fabric"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 curved chairs"
+    ],
+    [
+     "Finish",
+     "Two-tone fabric chairs, dark wood"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-06.jpg",
+    "images/maf-dn-06-2.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 72
+  },
+  {
+   "code": "MAF-DN-07",
+   "name": "V-Leg Dining Set with Blush Chairs",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "Cream marble-look top, wooden V-leg base",
+   "description": "A cream marble-look top on wooden V-shaped legs joined by a Y-shaped base, with six blush-pink fabric chairs in wooden frames.",
+   "keys": [
+    "V-leg wooden base",
+    "Blush fabric chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "Cream marble-look top, wooden V-leg base"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-07.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 73
+  },
+  {
+   "code": "MAF-DN-08",
+   "name": "V-Leg Dining Set with Channel Chairs",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "Cream marble-look top, wooden V-leg base",
+   "description": "The same V-leg table with a cream marble-look top, here with six cream chairs with channel-stitched backs and curved wooden frames.",
+   "keys": [
+    "V-leg wooden base",
+    "Channel-back chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "Cream marble-look top, wooden V-leg base"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-08.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 74
+  },
+  {
+   "code": "MAF-DN-09",
+   "name": "X-Leg Dining Set with Lilac Chairs",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "White marble-look top, wooden X legs",
+   "description": "A white marble-look top with light gold veins on crossed wooden X legs, with six tall lilac button-back chairs.",
+   "keys": [
+    "Crossed X legs",
+    "Button-back chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "White marble-look top, wooden X legs"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-09.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 75
+  },
+  {
+   "code": "MAF-DN-10",
+   "name": "Cross Pedestal Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + 6 chairs",
+   "material": "White marble-look top, slatted wooden pedestal",
+   "description": "A white marble-look top on a crossed, slatted wooden pedestal with a wide base, with six mauve button-back chairs.",
+   "keys": [
+    "Crossed slatted pedestal",
+    "Button-back chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + 6 chairs"
+    ],
+    [
+     "Finish",
+     "White marble-look top, slatted wooden pedestal"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-10.jpg",
+    "images/maf-dn-10-2.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 76
+  },
+  {
+   "code": "MAF-DN-11",
+   "name": "U-Frame Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + chairs",
+   "material": "White marble-look top, wooden U-frame base",
+   "description": "A white marble-look top on rounded U-shaped wooden frame legs, with cream chairs that have carved wooden tops.",
+   "keys": [
+    "U-frame wooden base",
+    "Carved chair tops"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + chairs"
+    ],
+    [
+     "Finish",
+     "White marble-look top, wooden U-frame base"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-11.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 77
+  },
+  {
+   "code": "MAF-DN-12",
+   "name": "Long Marble-Look Dining Set",
+   "category": "dining",
+   "subgroup": "dining-sets",
+   "summary": "Table + chairs",
+   "material": "White and grey marble-look top",
+   "description": "A long dining table with a white and grey marble-look top and fabric chairs in wooden frames, for a large family.",
+   "keys": [
+    "Long table",
+    "Fabric chairs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Size, top and chair fabric can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Table + chairs"
+    ],
+    [
+     "Finish",
+     "White and grey marble-look top"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Finish",
+     "values": [
+      "As shown",
+      "Other (tell us)"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "As shown",
+      "Made to your size"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-12.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:45:00.000Z",
+   "order": 78
   }
  ]
 }
