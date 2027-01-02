@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T13:50:00.000Z",
+ "updated": "2027-01-02T15:15:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -167,12 +167,16 @@
   {
    "id": "made-to-order",
    "name": "Made to Order",
-   "title": "LED Mirrors, Sideboards & Shoe Cabinets",
+   "title": "Mirrors, Sideboards & Shoe Cabinets",
    "intro": "Designs we can make to order in our workshop. Most are model photos, not photos of our showroom stock; pieces marked Our work are ones we made. Size, colour and finish are made to your choice.",
    "subgroups": [
     {
      "id": "led-mirrors",
      "name": "LED Mirrors"
+    },
+    {
+     "id": "standing-mirrors",
+     "name": "Standing Mirrors"
     },
     {
      "id": "sideboards",
@@ -5586,6 +5590,63 @@
    "active": true,
    "updatedAt": "2027-01-02T13:50:00.000Z",
    "order": 79
+  },
+  {
+   "code": "MAF-MO-12",
+   "name": "Standing Mirror",
+   "category": "made-to-order",
+   "subgroup": "standing-mirrors",
+   "summary": "157 cm high × 47 cm wide · arch or zigzag",
+   "material": "Mirror with slim black frame",
+   "description": "A full-length standing mirror, 157 cm high and 47 cm wide, with a slim black frame. It comes in two shapes: arch type with a rounded top, and zigzag type with wavy sides.",
+   "keys": [
+    "157 × 47 cm",
+    "Arch or zigzag shape"
+   ],
+   "tags": [],
+   "features": [
+    "Made in our own workshop",
+    "Arch type or zigzag type",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Height",
+     "157 cm"
+    ],
+    [
+     "Width",
+     "47 cm"
+    ],
+    [
+     "Shapes",
+     "Arch (rounded top), Zigzag (wavy)"
+    ],
+    [
+     "Frame",
+     "Slim black"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Shape",
+     "values": [
+      "Arch type",
+      "Zigzag type"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-mo-12.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": false,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T15:15:00.000Z",
+   "order": 80
   }
  ]
 }
