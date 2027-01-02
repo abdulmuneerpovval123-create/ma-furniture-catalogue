@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T13:45:00.000Z",
+ "updated": "2027-01-02T13:50:00.000Z",
  "settings": {
   "brand": "M A FURNITURE",
   "subtitle": "Manufacturing, Wholesale, Interior Work & Retail",
@@ -140,11 +140,15 @@
    "id": "dining",
    "name": "Dining",
    "title": "Kitchen & Dining Tables",
-   "intro": "Kitchen and dining tables with chairs. Size and finish can be made to your choice.",
+   "intro": "Kitchen and dining tables with chairs, and dining chairs on their own. Size and finish can be made to your choice.",
    "subgroups": [
     {
      "id": "dining-sets",
      "name": "Table & Chairs"
+    },
+    {
+     "id": "dining-chairs",
+     "name": "Dining Chairs"
     }
    ]
   },
@@ -5533,6 +5537,55 @@
    "active": true,
    "updatedAt": "2027-01-02T13:45:00.000Z",
    "order": 78
+  },
+  {
+   "code": "MAF-DN-13",
+   "name": "Grey Upholstered Dining Chair",
+   "category": "dining",
+   "subgroup": "dining-chairs",
+   "summary": "Dining chair",
+   "material": "Grey upholstery, solid wood legs",
+   "description": "A dining chair with a tall curved back and padded arms in grey upholstery, on a solid wood frame with angled legs.",
+   "keys": [
+    "Curved high back",
+    "Solid wood legs"
+   ],
+   "tags": [],
+   "features": [
+    "Made to order in our own workshop",
+    "Fabric colour can be made to your choice",
+    "Ask on WhatsApp for a quote"
+   ],
+   "specs": [
+    [
+     "Shown as",
+     "Dining chair"
+    ],
+    [
+     "Finish",
+     "Grey upholstery, solid wood legs"
+    ]
+   ],
+   "options": [
+    {
+     "name": "Fabric",
+     "values": [
+      "Grey, as shown",
+      "Other (tell us)"
+     ]
+    }
+   ],
+   "images": [
+    "images/maf-dn-13.jpg"
+   ],
+   "imagePos": "50% 50%",
+   "styled": false,
+   "render": true,
+   "price": null,
+   "showPrice": false,
+   "active": true,
+   "updatedAt": "2027-01-02T13:50:00.000Z",
+   "order": 79
   }
  ]
 }
